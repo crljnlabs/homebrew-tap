@@ -3,7 +3,6 @@
 Mac apps by crljn.labs, signed with a Developer ID and notarized by Apple. Apple silicon only.
 
 ```bash
-brew trust crljnlabs/tap   # once: Homebrew loads casks of non-official taps only when trusted
 brew install --cask crljnlabs/tap/anydeck
 brew install --cask crljnlabs/tap/actlete
 brew install --cask crljnlabs/tap/actlete-admin

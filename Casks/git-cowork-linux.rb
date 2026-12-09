@@ -7,9 +7,10 @@ cask "git-cowork-linux" do
   desc "Git client with a task board and reviews stored in the repository"
   homepage "https://github.com/crljnlabs/git-cowork-linux"
 
-  # Apple silicon only: there is no Intel build.
+  # Apple silicon only: there is no Intel build. macOS 14: build-mac-app.sh's
+  # LSMinimumSystemVersion.
   depends_on arch: :arm64
-  depends_on :macos
+  depends_on macos: ">= :sonoma"
 
   app "git-cowork-linux.app"
 
