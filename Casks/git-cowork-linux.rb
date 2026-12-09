@@ -10,7 +10,7 @@ cask "git-cowork-linux" do
   # Apple silicon only: there is no Intel build. macOS 14: build-mac-app.sh's
   # LSMinimumSystemVersion.
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "git-cowork-linux.app"
 
