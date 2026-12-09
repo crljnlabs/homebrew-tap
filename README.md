@@ -3,13 +3,15 @@
 Mac apps by crljn.labs, signed with a Developer ID and notarized by Apple. Apple silicon only.
 
 ```bash
-brew install --cask crljnlabs/tap/anydeck
-brew install --cask crljnlabs/tap/actlete
-brew install --cask crljnlabs/tap/actlete-admin
-brew install --cask crljnlabs/tap/git-cowork-linux
+brew install --cask --force crljnlabs/tap/anydeck
+brew install --cask --force crljnlabs/tap/actlete
+brew install --cask --force crljnlabs/tap/actlete-admin
+brew install --cask --force crljnlabs/tap/git-cowork-linux
 ```
 
-Updates come with `brew upgrade`. `brew uninstall --zap --cask <name>` also removes the app's data.
+The same line updates. With the tap's name in it Homebrew looks at the tap first, while a plain
+`brew upgrade` looks only about once a day. `--force` replaces an app that was installed another way.
+`brew uninstall --zap --cask <name>` also removes the app's data.
 
 | Cask | App |
 | --- | --- |
