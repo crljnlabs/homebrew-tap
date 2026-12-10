@@ -1,11 +1,11 @@
 cask "git-cowork-linux" do
-  version "0.1.3"
-  sha256 "9a704d67d0f8babceae94e2c2d6b3c57c95cc647e6c007c30eaafaaa768d45a2"
+  version "0.1.4"
+  sha256 "aeb55888de41e4a1baf32c69ec1781a3611c3425c6f85f2a3af1af759f28bc90"
 
-  url "https://github.com/crljnlabs/git-cowork-linux/releases/download/v#{version}/git-cowork-linux-#{version}-macos-arm64.dmg"
+  url "https://github.com/crljnlabs/git-cowork/releases/download/v#{version}/git-cowork-linux-#{version}-macos-arm64.dmg"
   name "git-cowork-linux"
   desc "Git client with a task board and reviews stored in the repository"
-  homepage "https://github.com/crljnlabs/git-cowork-linux"
+  homepage "https://github.com/crljnlabs/git-cowork"
 
   # Apple silicon only: there is no Intel build. macOS 14: build-mac-app.sh's
   # LSMinimumSystemVersion.
