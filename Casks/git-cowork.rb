@@ -1,6 +1,6 @@
 cask "git-cowork" do
-  version "0.1.9"
-  sha256 "d9b7f4f66a1ba1f5e904c9af47520e70e7ddfd96327a90582cc87f07ca5240ad"
+  version "0.1.10"
+  sha256 "e2657e87bbe5a9ce49d8eba015a495295d6b8fc26ff42dee6ac1f192dd0caa1b"
 
   url "https://github.com/crljnlabs/git-cowork/releases/download/v#{version}/git-cowork-#{version}-macos-arm64.dmg"
   name "git-cowork"
