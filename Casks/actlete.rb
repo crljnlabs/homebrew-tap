@@ -1,6 +1,6 @@
 cask "actlete" do
-  version "0.2.0"
-  sha256 "fd7324344b4e09154163939f3e9d355131d46403e4b8231a75ed627d50b50af1"
+  version "0.3.0"
+  sha256 "8ac3d1aa84852645dfde557de3f064b1c509b723406c2e7fc82ad1356e1d63af"
 
   url "https://github.com/crljnlabs/homebrew-tap/releases/download/desktop-v#{version}/actlete-v#{version}-macos-arm64.dmg"
   name "actlete"
