@@ -1,6 +1,6 @@
 cask "actlete-admin" do
-  version "0.2.0"
-  sha256 "77dc563fc938edb2aeb153d6ef2bf83ca2cd8b0f1cd722b05d8a7ad65f6d6358"
+  version "0.4.0"
+  sha256 "4c81de572c6ba0ac9931eb26f5d48016bee8a89d5a88d5585619052ef6e025b4"
 
   url "https://github.com/crljnlabs/homebrew-tap/releases/download/admin-v#{version}/actlete-admin-v#{version}-macos-arm64.dmg"
   name "actlete Admin"
