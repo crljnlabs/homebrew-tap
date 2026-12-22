@@ -1,6 +1,6 @@
 cask "anydeck" do
-  version "0.2.2"
-  sha256 "3696bf13c2e26c639e2d0e656bf16bdcdedfd25b61b1411aa8921181e2a3f8e8"
+  version "0.3.0"
+  sha256 "24c332eb3f9b76833e3cd33613333483dec9f414e7f9ed2355176604314cc598"
 
   url "https://github.com/crljnlabs/homebrew-tap/releases/download/anydeck-v#{version}/anydeck-v#{version}-macos-arm64.dmg"
   name "Anydeck"
